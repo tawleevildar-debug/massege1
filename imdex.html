@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Массаж при болях в спине — Гульнур</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f5efe6;
+    color: #2b2b2b;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 8%;
+}
+
+.hero-text {
+    max-width: 520px;
+}
+
+.hero-text h1 {
+    font-family: 'Lora', serif;
+    font-size: 46px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: block;
+    margin-top: 15px;
+    background-color: #c97b63;
+    color: #fff;
+    padding: 18px 36px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 18px;
+    text-align: center;
+}
+
+.btn-telegram {
+    display: block;
+    margin-top: 15px;     /* отступ вниз */
+    background-color: #c97b63;
+    color: #fff;
+    padding: 18px 36px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* REVIEWS CARDS */
+.reviews-cards {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 60px;
+}
+
+.review-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    width: 300px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+.review-card p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.review-card strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.stars {
+    color: #f4b400;
+    font-size: 18px;
+}
+
+/* SUBTITLE */
+.reviews-subtitle {
+    font-family: 'Lora', serif;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+/* REVIEWS GALLERY */
+.reviews-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 20px;
+}
+
+.reviews-gallery img {
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.reviews-gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* MOBILE */
+max-width: 768px {
+    .reviews-cards {
+        flex-direction: column;
+    }
+
+    .review-card {
+        width: 100%;
+    }
+}
+
+.services-btn,
+button.btn {
+margin-top: 25px;
+}
+
+.btn-t {
+    background-color: #c97b63;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.footer-contact {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.footer-telegram {
+    background-color: #c97b63;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.hero-title {
+    margin-bottom: 20px;
+}
+
+.hero-main {
+    display: block;
+    font-family: 'Lora', serif;
+    font-size: 64px;       /* БОЛЬШЕ */
+    line-height: 1.1;
+}
+
+.hero-sub {
+    display: block;
+    margin-top: 10px;      /* ЧУТЬ НИЖЕ */
+    font-size: 28px;       /* МЕНЬШЕ */
+    font-weight: 400;
+    opacity: 0.85;
+}
+
+.btn-note {
+    font-size: 13px;
+    margin-top: 8px;
+    opacity: 0.7;
+}
+
+/* HERO SLIDER */
+.hero-slider {
+    position: relative;
+    width: 420px;
+    height: 520px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.hero-slider img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1.2s ease;
+}
+
+.hero-slider img.active {
+    opacity: 1;
+}
+
+/* SECTIONS */
+section {
+    padding: 80px 8%;
+}
+
+h2 {
+    font-family: 'Lora', serif;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+/* REQUESTS */
+.requests ul {
+    columns: 2;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* MASTER */
+.master {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+}
+
+.master-photo {
+    width: 260px;
+    height: 320px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-right: 50px;
+}
+
+/* SERVICES */
+.services-list {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.service {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.all-services {
+    display: none;
+    margin-top: 30px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.all-services ul {
+    font-size: 18px;
+    line-height: 1.8;
+    padding-left: 20px;
+}
+
+/* STEPS */
+.steps ol {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* REVIEWS SLIDER */
+.reviews-slider {
+    position: relative;
+    max-width: 360px;
+    height: 520px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.reviews-slider img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1.2s ease;
+}
+
+.reviews-slider img.active {
+    opacity: 1;
+}
+
+/* FOOTER */
+footer {
+    padding: 50px 8%;
+    background-color: #eee4d8;
+    font-size: 16px;
+}
+
+.map-link {
+    font-size: 14px;
+    color: #666;
+    text-decoration: underline;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        padding: 30px 6%;
+    }
+	
+.hero-main {
+    font-size: 42px;
+}
+
+.hero-sub {
+    font-size: 22px;
+}
+    .hero-slider {
+        width: 100%;
+        height: 300px;
+        margin-bottom: 25px;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .requests ul {
+        columns: 1;
+    }
+
+    .master {
+        flex-direction: column;
+    }
+
+    .master-photo {
+        width: 100%;
+        margin-bottom: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-text">
+        <h1 class="hero-title">
+    <span class="hero-main">Массаж</span>
+    <span class="hero-sub">при болях в спине и шее</span>
+</h1>
+        <p>Онемение рук, головные боли, напряжение.<br>Специалист с медицинским образованием.</p>
+
+        <a href="https://dikidi.net/1988425" target="_blank" class="btn">Записаться онлайн</a>
+        
+        <a href="https://t.me/Massage_Tumen1" target="_blank" class="btn-telegram">Написать в Telegram</a>
+ 
+        <div class="btn-note">Запись через Dikidi или Telegram</div>
+
+     </div>
+
+    <div class="hero-slider">
+        <img src="img/back1.jpg" class="active">
+        <img src="img/back2.jpg">
+        <img src="img/back3.jpg">
+        <img src="img/back4.jpg">
+    </div>
+</section>
+
+<!-- REQUESTS -->
+<section class="requests">
+    <h2>С какими состояниями я работаю</h2>
+    <ul>
+        <li>Боли в спине и шее</li>
+        <li>Онемение пальцев рук</li>
+        <li>Невралгии</li>
+        <li>Головные боли</li>
+        <li>Нарушение сна</li>
+        <li>Мышечные зажимы</li>
+        <li>Хроническая усталость</li>
+        <li>Восстановление после нагрузок</li>
+    </ul>
+</section>
+
+<!-- MASTER -->
+<section class="master">
+    <div class="master-photo" style="background-image:url('img/master.jpg');"></div>
+    <div>
+        <h2>Гульнур — специалист по массажу</h2>
+        <p>Специалист с медицинским образованием. Работаю аккуратно, без боли, с учётом состояния клиента.</p>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section>
+    <h2>Услуги</h2>
+
+    <div class="services-list">
+        <div class="service"><strong>Медицинский массаж</strong><p>При болях и невралгии</p></div>
+        <div class="service"><strong>Расслабляющий массаж</strong><p>Снятие напряжения</p></div>
+        <div class="service"><strong>Индивидуальный подход</strong><p>Подбор техники</p></div>
+    </div>
+
+    <button class="btn" onclick="toggleServices()">Все услуги и цены</button>
+
+    <div class="all-services" id="allServices">
+        <ul>
+            <li>Шея, спина, поясница — 1500 ₽</li>
+            <li>Шея, спина, поясница + руки — 1750 ₽</li>
+            <li>Общий массаж (классический) — 2100 ₽</li>
+            <li>Общий массаж (классический) — 3000 ₽</li>
+            <li>Авторский массаж шея, спина, поясница — 1750 ₽</li>
+            <li>Авторский массаж шея, спина, поясница + руки — 2150 ₽</li>
+            <li>Авторский массаж всего тела — 2750 ₽</li>
+            <li>Ноги + седалищный нерв + поясница — 2000 ₽</li>
+            <li>Ноги + седалищный нерв + поясница — 2650 ₽</li>
+            <li>Релакс массаж — 1800 ₽</li>
+            <li>Антицеллюлитный лимфодренаж — 1700 ₽</li>
+            <li>Антицеллюлитный лимфодренаж — 2000 ₽</li>
+            <li>Антицеллюлитный лимфодренаж (всего тела) — 2650 ₽</li>
+            <li>Висцеральный массаж живота — 1350 ₽</li>
+            <li>Вакуумный массаж — 600 ₽</li>
+            <li>Хиджама (10–12 банок) — 2500 ₽</li>
+            <li>Медовый массаж — 1300 ₽</li>
+            <li>Массаж головы — 1200 ₽</li>
+            <li>Массаж лица — 1350 ₽</li>
+            <li>Массаж лица — 2100 ₽</li>
+            <li>Массаж стоп — 1500 ₽</li>
+        </ul>
+    </div>
+</section>
+
+<!-- REVIEWS -->
+<section>
+    <h2>Отзывы клиентов</h2>
+
+    <!-- ТЕКСТОВЫЕ ОТЗЫВЫ -->
+    <div class="reviews-cards">
+        <div class="review-card">
+            <p>После курса массажа ушли боли в шее и спине, стала лучше спать.</p>
+            <strong>Анна</strong>
+            <div class="stars">★★★★★</div>
+        </div>
+
+        <div class="review-card">
+            <p>Очень аккуратная работа, без боли. Чувствуется медицинский подход.</p>
+            <strong>Екатерина</strong>
+            <div class="stars">★★★★★</div>
+        </div>
+
+        <div class="review-card">
+            <p>Пришла с зажимами и головными болями — состояние заметно улучшилось.</p>
+            <strong>Мария</strong>
+            <div class="stars">★★★★★</div>
+        </div>
+    </div>
+
+    <!-- ФОТО-ОТЗЫВЫ -->
+    <h3 class="reviews-subtitle">Реальные отзывы клиентов</h3>
+
+    <div class="reviews-gallery">
+        <img src="img/reviews1.jpg" alt="Отзыв">
+        <img src="img/reviews2.jpg" alt="Отзыв">
+        <img src="img/reviews3.jpg" alt="Отзыв">
+        <img src="img/reviews4.jpg" alt="Отзыв">
+        <img src="img/reviews5.jpg" alt="Отзыв">
+        <img src="img/reviews6.jpg" alt="Отзыв">
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="footer-contact">
+<span>  +7 982 771 72 72</span>
+<a href="https://dikidi.net/1988425" target="_blank" class="btn-t">Записаться онлайн</a>
+<a href="https://t.me/Massage_Tumen1" target="_blank" class="footer-telegram">
+Написать в Telegram
+</a>
+</div>
+
+<p>  г. Тюмень, ул. Алматинская, д. 4</p>
+<a href="https://go.2gis.com/FCDvz" target="_blank" class="map-link">Посмотреть в 2ГИС</a>
+</footer>
+
+<script>
+/* HERO SLIDER */
+const heroSlides = document.querySelectorAll('.hero-slider img');
+let heroIndex = 0;
+
+setInterval(() => {
+    heroSlides[heroIndex].classList.remove('active');
+    heroIndex = (heroIndex + 1) % heroSlides.length;
+    heroSlides[heroIndex].classList.add('active');
+}, 4000);
+
+/* REVIEWS SLIDER */
+const reviewSlides = document.querySelectorAll('.reviews-slider img');
+let reviewIndex = 0;
+
+setInterval(() => {
+    reviewSlides[reviewIndex].classList.remove('active');
+    reviewIndex = (reviewIndex + 1) % reviewSlides.length;
+    reviewSlides[reviewIndex].classList.add('active');
+}, 3500);
+
+/* SERVICES TOGGLE */
+function toggleServices() {
+    const el = document.getElementById('allServices');
+    el.style.display = el.style.display === 'block' ? 'none' : 'block';
+}
+</script>
+
+</body>
+</html>
+
